@@ -1,0 +1,957 @@
+[
+  {
+    "name": "00001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "00447_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "00501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "00711_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "00811_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "00851_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "01001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "01121_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "01247_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "01501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "02001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "02501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "02801_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03151_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03367_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03566_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "03741_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "04001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "04041_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "04501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "05001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "05231_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "05501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "06001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "06501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "06801_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "07001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "07011_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "07501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "08001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "08501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "09001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "09501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "10001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "10501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "11001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "11501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "12001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "12191_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "12251_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "12501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "13001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "13501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14241_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14413_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14711_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "14811_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "15001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "15101_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "15501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "16001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "16101_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "16501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "16801_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "17001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "17501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "18001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "18501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "18581_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "18701_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "19001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "19021_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "19211_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "19501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "20001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "20501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "21001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "21491_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "21501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "21591_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "22001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "22501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "23001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "23501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "24001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "24501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "25001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "25501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "26001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "26501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "27001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "27501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "28001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "28501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "29001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "29501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "30001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "30501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "31001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "31501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "32001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "32501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "33001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "33501_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "34001_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "34426_play.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "34513_set1.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "34641_set1.png",
+    "pixels": 517,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "34751_set1.png",
+    "pixels": 517,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "34994_set1.png",
+    "pixels": 328,
+    "bbox": [
+      124,
+      170,
+      193,
+      181
+    ]
+  },
+  {
+    "name": "35257_set1.png",
+    "pixels": 513,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "35311_set1.png",
+    "pixels": 501,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "35481_set1.png",
+    "pixels": 501,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "35875_set1.png",
+    "pixels": 501,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "36261_loadout.png",
+    "pixels": 501,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "36541_loadout.png",
+    "pixels": 501,
+    "bbox": [
+      124,
+      170,
+      219,
+      181
+    ]
+  },
+  {
+    "name": "36721_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "36841_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "36961_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37081_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37201_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37321_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37441_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37561_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37681_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37801_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "37921_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38041_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38161_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38281_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38401_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38521_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38641_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38761_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "38881_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39001_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39121_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39241_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39361_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39481_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39601_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39721_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39841_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "39961_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40081_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40201_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40321_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40441_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40561_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40681_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40801_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "40921_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41041_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41161_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41281_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41401_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41521_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41641_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41761_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "41881_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42001_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42121_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42241_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42361_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42481_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42601_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42721_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42841_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "42961_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43081_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43201_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43321_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43441_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43561_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43681_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43801_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "43921_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44041_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44161_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44281_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44401_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44521_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44641_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44699_duel.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "44924_main.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "45024_save.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "45430_prompt.png",
+    "pixels": 0,
+    "bbox": null
+  },
+  {
+    "name": "46056_result.png",
+    "pixels": 0,
+    "bbox": null
+  }
+]

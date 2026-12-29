@@ -1,0 +1,11 @@
+{
+  "stem": "satomi-cn-r21-dot",
+  "source": "8815942a62d6c7d022cf0937fd3de9a2f9e7f0e35944b1730c05002ee30d1889",
+  "tracks": [
+    "6fae755c9baf8266e838f37c2d990b2302a6decdd600f5c262538ffacd744ee8",
+    "7d97afd3daa5ce8bb77adcdb1f88baff8f52f4b838d6c4570bdd0f9cfe9dd54b"
+  ],
+  "target": "3637297095b0f5e9dafafdb186e69c3841bac25308096df72fb6d915072a64bc",
+  "cue": "6a9744305efee78f147a599ccf768606cb9a01901f3cd5461addb8d5673a7d2c",
+  "xdelta": "db49b276008e35ceef14ce53425bcf0748eed2eb533e0395b562949fee324935"
+}

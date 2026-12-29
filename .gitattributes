@@ -1,0 +1,3 @@
+# Release packages have verified byte-for-byte checksums, including text/CUE manifests.
+Satomi-no-Nazo/releases/r21-dot/** -text
+Ancient-Roman/releases/v17/** -text

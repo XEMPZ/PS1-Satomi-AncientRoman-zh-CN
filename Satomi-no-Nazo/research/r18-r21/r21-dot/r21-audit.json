@@ -1,0 +1,494 @@
+{
+  "r19": "7c87025a9b7acf474a427b09962eb7ec3c284c6c4635464ef67a20b5bd1e8fdf",
+  "r21": "3637297095b0f5e9dafafdb186e69c3841bac25308096df72fb6d915072a64bc",
+  "changed_sectors": [
+    48,
+    163,
+    164,
+    168,
+    241,
+    242,
+    243,
+    245,
+    258,
+    259,
+    262,
+    267
+  ],
+  "edit_counts": {
+    "r20 added large glyph 态": 1,
+    "r20 added large glyph 档": 1,
+    "r20 added large glyph 择": 1,
+    "r20 desc": 1,
+    "r20 extra": 1,
+    "r20 params": 1,
+    "r20 filter": 1,
+    "r20 upload": 1,
+    "r20 sprite": 1,
+    "r20 main": 1,
+    "r20 wrapper": 1,
+    "r20 markerwrapper": 1,
+    "r21 title submenu marker mem": 1,
+    "r21 title submenu marker sound": 6,
+    "r20 small label entry hook": 1,
+    "r20 tile renderer hook": 1
+  },
+  "media_unchanged": true,
+  "exact_rebuild": true,
+  "same_frame": {
+    "0": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "10200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "10800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "11400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "1200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "12000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "12600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "13200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "13800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "14400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "15000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "1530": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "15600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "16200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "16800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "17400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "17811": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "1800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "18000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "18382": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "18600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "19200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "19800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "20022": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "20400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "21000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "2160": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "21600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "22200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "22800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "23400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "2400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "24000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "24600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "25080": {
+      "changed_pixels": 1092,
+      "bounds": [
+        120,
+        80,
+        143,
+        171
+      ],
+      "outside": 0
+    },
+    "25200": {
+      "changed_pixels": 1092,
+      "bounds": [
+        120,
+        80,
+        143,
+        171
+      ],
+      "outside": 0
+    },
+    "25800": {
+      "changed_pixels": 1092,
+      "bounds": [
+        120,
+        80,
+        143,
+        171
+      ],
+      "outside": 0
+    },
+    "26400": {
+      "changed_pixels": 1092,
+      "bounds": [
+        120,
+        80,
+        143,
+        171
+      ],
+      "outside": 0
+    },
+    "26652": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "27000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "27600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "27973": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "28200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "28693": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "28800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "28813": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "29400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "29503": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "29863": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "3000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "30000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "30388": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "3196": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "3600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "4200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "4800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "5400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "5462": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "6000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "6600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "7200": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "7800": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "8193": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "8400": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "8552": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "9000": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "9600": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    }
+  },
+  "saya": {
+    "3714": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "5790": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "8154": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    }
+  },
+  "sound": {
+    "1530": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "1590": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "1650": {
+      "changed_pixels": 481,
+      "bounds": [
+        128,
+        56,
+        163,
+        83
+      ],
+      "outside": 0
+    },
+    "1710": {
+      "changed_pixels": 481,
+      "bounds": [
+        128,
+        56,
+        163,
+        83
+      ],
+      "outside": 0
+    },
+    "1770": {
+      "changed_pixels": 481,
+      "bounds": [
+        128,
+        56,
+        163,
+        83
+      ],
+      "outside": 0
+    },
+    "1830": {
+      "changed_pixels": 481,
+      "bounds": [
+        128,
+        56,
+        163,
+        83
+      ],
+      "outside": 0
+    },
+    "1920": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "2070": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "2130": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    },
+    "2250": {
+      "changed_pixels": 0,
+      "bounds": null,
+      "outside": 0
+    }
+  },
+  "card_sha": "3578d2a0874e96f2c3ac47f2b615b028b5ce482395114857aeb838cb92941d78",
+  "cores": {
+    "mednafen_psx_libretro.dll": "ba19e8d0ba3483b0d252ea4a8f69b2b8acd23d8c9a7fa28bb31f7562937db995",
+    "swanstation_libretro.dll": "2159c02df8ef16ee3206503172975edc1b885d18fbacf945ad32df449bbece06"
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "core": "swan",
+    "mode": "magic",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 943,
+    "bbox": [
+      124,
+      172,
+      206,
+      187
+    ]
+  },
+  {
+    "core": "swan",
+    "mode": "status",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 1146,
+    "bbox": [
+      124,
+      172,
+      219,
+      187
+    ]
+  },
+  {
+    "core": "swan",
+    "mode": "items",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 1063,
+    "bbox": [
+      124,
+      172,
+      219,
+      187
+    ]
+  },
+  {
+    "core": "swan",
+    "mode": "equip",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 1130,
+    "bbox": [
+      124,
+      172,
+      219,
+      187
+    ]
+  },
+  {
+    "core": "beetle",
+    "mode": "magic",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 769,
+    "bbox": [
+      126,
+      170,
+      203,
+      181
+    ]
+  },
+  {
+    "core": "beetle",
+    "mode": "status",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 907,
+    "bbox": [
+      126,
+      170,
+      215,
+      181
+    ]
+  },
+  {
+    "core": "beetle",
+    "mode": "items",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 875,
+    "bbox": [
+      126,
+      170,
+      215,
+      181
+    ]
+  },
+  {
+    "core": "beetle",
+    "mode": "equip",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "pixels": 876,
+    "bbox": [
+      126,
+      170,
+      215,
+      181
+    ]
+  }
+]

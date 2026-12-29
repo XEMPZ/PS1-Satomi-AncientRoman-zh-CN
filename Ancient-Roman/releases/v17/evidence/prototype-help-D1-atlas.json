@@ -1,0 +1,155 @@
+{
+  "disc": 1,
+  "version": "prototype-help",
+  "labels": [
+    {
+      "characters": "等级",
+      "offset": 16820,
+      "raw": "9399846f00",
+      "codes": [
+        "9399",
+        "846f"
+      ],
+      "tokens": [
+        "d52b",
+        "d453"
+      ]
+    },
+    {
+      "characters": "魔攻",
+      "offset": 16960,
+      "raw": "96828d5500",
+      "codes": [
+        "9682",
+        "8d55"
+      ],
+      "tokens": [
+        "d409",
+        "d52d"
+      ]
+    },
+    {
+      "characters": "攻击",
+      "offset": 16998,
+      "raw": "8d55847a00",
+      "codes": [
+        "8d55",
+        "847a"
+      ],
+      "tokens": [
+        "d52d",
+        "d469"
+      ]
+    },
+    {
+      "characters": "魔防",
+      "offset": 17028,
+      "raw": "9682966800",
+      "codes": [
+        "9682",
+        "9668"
+      ],
+      "tokens": [
+        "d409",
+        "d52c"
+      ]
+    },
+    {
+      "characters": "防御",
+      "offset": 17060,
+      "raw": "9668864b00",
+      "codes": [
+        "9668",
+        "864b"
+      ],
+      "tokens": [
+        "d52c",
+        "d607"
+      ]
+    },
+    {
+      "characters": "暴伤",
+      "offset": 17096,
+      "raw": "85a285e600",
+      "codes": [
+        "85a2",
+        "85e6"
+      ],
+      "tokens": [
+        "d570",
+        "d5ce"
+      ]
+    },
+    {
+      "characters": "速度",
+      "offset": 17130,
+      "raw": "91ac937800",
+      "codes": [
+        "91ac",
+        "9378"
+      ],
+      "tokens": [
+        "d4ab",
+        "d5c7"
+      ]
+    },
+    {
+      "characters": "暴率",
+      "offset": 17152,
+      "raw": "85a28a5400",
+      "codes": [
+        "85a2",
+        "8a54"
+      ],
+      "tokens": [
+        "d570",
+        "d69d"
+      ]
+    }
+  ],
+  "manifest_totals": {
+    "menu_ok": 580,
+    "dialog_ok": 1801,
+    "dialog_empty": 1
+  },
+  "manifest_nonmatches": [],
+  "manifest_nonok": [
+    {
+      "mode": "dialog",
+      "char": "　",
+      "code": "8140",
+      "manifest_token": "c000",
+      "match": true,
+      "status": "empty",
+      "token": "c000",
+      "page": 12,
+      "selector": 0,
+      "row": 0,
+      "col": 0,
+      "nonzero": 0,
+      "mask_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+    }
+  ],
+  "total_table_tokens": 843,
+  "all_mt_nonok": [
+    {
+      "code": "8140",
+      "char": "　",
+      "status": "empty",
+      "token": "d001",
+      "page": 13,
+      "selector": 0,
+      "row": 0,
+      "col": 1,
+      "nonzero": 0,
+      "mask_sha256": "2ea9ab9198d1638007400cd2c3bef1cc745b864b76011a0e1bc52180ac6452d4"
+    }
+  ],
+  "menu_records": 500,
+  "menu_referenced_pairs": 1712,
+  "menu_bad": [],
+  "excluded_reserved_MT_ranges": [
+    "8500-857f",
+    "85fe-863f"
+  ]
+}
