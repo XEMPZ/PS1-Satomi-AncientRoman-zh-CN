@@ -1,0 +1,30 @@
+{
+  "frame": 570,
+  "items": [
+    [
+      69,
+      176,
+      99999,
+      9999
+    ],
+    [
+      71,
+      195,
+      9999,
+      999
+    ],
+    [
+      75,
+      116,
+      999,
+      99
+    ],
+    [
+      178,
+      178,
+      1,
+      9
+    ]
+  ],
+  "note": "stress rendering, NOT natural play or final image change"
+}

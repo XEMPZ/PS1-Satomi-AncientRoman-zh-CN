@@ -1,0 +1,450 @@
+{
+  "base": "3637297095b0f5e9dafafdb186e69c3841bac25308096df72fb6d915072a64bc",
+  "r22": "6ad9d5ea0a9eddbda51d29015c20c8ee3ef741cc7a38cfb8abba537bba431ed6",
+  "changed_sectors": [
+    48,
+    68,
+    69,
+    144,
+    175,
+    176,
+    177,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    249,
+    250,
+    251,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266
+  ],
+  "edit_count": 195,
+  "media_unchanged": true,
+  "exact_rebuild": true,
+  "full": {
+    "0": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "10200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "10800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "11400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "12000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "12600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "13200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "13800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "14400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "15000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1530": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "15600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "16200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "16800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "17400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "17811": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "18000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "18382": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "18600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "19200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "19800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "20022": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "20400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "21000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "2160": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "21600": {
+      "changed_pixels": 135,
+      "bounds": [
+        117,
+        123,
+        131,
+        138
+      ]
+    },
+    "22200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "22800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "23400": {
+      "changed_pixels": 248,
+      "bounds": [
+        136,
+        96,
+        147,
+        138
+      ]
+    },
+    "2400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "24000": {
+      "changed_pixels": 2820,
+      "bounds": [
+        16,
+        48,
+        229,
+        131
+      ]
+    },
+    "24600": {
+      "changed_pixels": 144,
+      "bounds": [
+        113,
+        112,
+        140,
+        124
+      ]
+    },
+    "25080": {
+      "changed_pixels": 172,
+      "bounds": [
+        136,
+        93,
+        147,
+        138
+      ]
+    },
+    "25200": {
+      "changed_pixels": 177,
+      "bounds": [
+        136,
+        93,
+        147,
+        138
+      ]
+    },
+    "25800": {
+      "changed_pixels": 172,
+      "bounds": [
+        136,
+        93,
+        147,
+        138
+      ]
+    },
+    "26400": {
+      "changed_pixels": 177,
+      "bounds": [
+        136,
+        93,
+        147,
+        138
+      ]
+    },
+    "26652": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "27000": {
+      "changed_pixels": 236,
+      "bounds": [
+        112,
+        132,
+        123,
+        177
+      ]
+    },
+    "27600": {
+      "changed_pixels": 7648,
+      "bounds": [
+        0,
+        107,
+        254,
+        161
+      ]
+    },
+    "28200": {
+      "changed_pixels": 512,
+      "bounds": [
+        48,
+        182,
+        167,
+        193
+      ]
+    },
+    "28693": {
+      "changed_pixels": 3154,
+      "bounds": [
+        56,
+        96,
+        216,
+        227
+      ]
+    },
+    "28800": {
+      "changed_pixels": 3014,
+      "bounds": [
+        56,
+        96,
+        216,
+        227
+      ]
+    },
+    "28813": {
+      "changed_pixels": 3067,
+      "bounds": [
+        9,
+        56,
+        216,
+        227
+      ]
+    },
+    "29400": {
+      "changed_pixels": 724,
+      "bounds": [
+        48,
+        158,
+        167,
+        193
+      ]
+    },
+    "29503": {
+      "changed_pixels": 724,
+      "bounds": [
+        48,
+        158,
+        167,
+        193
+      ]
+    },
+    "29863": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "3000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "30000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "30388": {
+      "changed_pixels": 169,
+      "bounds": [
+        130,
+        106,
+        139,
+        151
+      ]
+    },
+    "3196": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "3600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "4200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "4800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "5400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "5462": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "6000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "6600": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "7200": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "7800": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "8193": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "8400": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "8552": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "9000": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "9600": {
+      "changed_pixels": 0,
+      "bounds": null
+    }
+  },
+  "saya": {
+    "3714": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "5790": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "8154": {
+      "changed_pixels": 0,
+      "bounds": null
+    }
+  },
+  "sound": {
+    "1530": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1590": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1650": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1710": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1770": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1830": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "1920": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "2070": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "2130": {
+      "changed_pixels": 0,
+      "bounds": null
+    },
+    "2250": {
+      "changed_pixels": 0,
+      "bounds": null
+    }
+  }
+}

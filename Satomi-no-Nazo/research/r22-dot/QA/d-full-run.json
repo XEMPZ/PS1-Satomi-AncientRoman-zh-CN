@@ -1,0 +1,76 @@
+{
+  "pid": 124976,
+  "options": {
+    "audio": false,
+    "photo": [
+      1530,
+      2160,
+      3196,
+      5462,
+      8193,
+      8552,
+      17811,
+      18382,
+      20022,
+      20550,
+      20620,
+      20650,
+      21000,
+      25080,
+      25200,
+      26652,
+      27941,
+      28000,
+      28050,
+      28100,
+      28200,
+      28693,
+      28813,
+      29503,
+      29863,
+      30388
+    ],
+    "disc": "r22-dot-d",
+    "tag": "r22-dot-d-full",
+    "end": 30388,
+    "state": null,
+    "seq": "full",
+    "every": 600,
+    "watch": [],
+    "snap": [
+      20550,
+      28000,
+      28693
+    ],
+    "save": [
+      17811,
+      18382,
+      20022,
+      26652
+    ]
+  },
+  "start": 0,
+  "end": 30388,
+  "state": null,
+  "hashes": {
+    "r22-dot-d\\satomi-cn-r22-dot-d.cue": "6d19e2f84c05e8665298c6cfbd43eb7e4363b46150159957afce6c26e2d457fd",
+    "r22-dot-d\\satomi-cn-r22-dot-d.bin": "6ad9d5ea0a9eddbda51d29015c20c8ee3ef741cc7a38cfb8abba537bba431ed6",
+    "work\\pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+    "work\\scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+  },
+  "av": {
+    "w": 256,
+    "h": 240,
+    "maxw": 640,
+    "maxh": 512,
+    "aspect": 1.3333333730697632,
+    "fps": 60.0,
+    "rate": 44100.0
+  },
+  "saves": [
+    17811,
+    18382,
+    20022,
+    26652
+  ]
+}

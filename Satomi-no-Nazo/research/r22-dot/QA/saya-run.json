@@ -1,0 +1,41 @@
+{
+  "pid": 125288,
+  "options": {
+    "audio": false,
+    "photo": [
+      3714,
+      5790,
+      8154,
+      9450,
+      10400
+    ],
+    "disc": "r22-dot",
+    "tag": "r22-dot-saya",
+    "end": 10400,
+    "state": null,
+    "seq": "saya",
+    "every": 600,
+    "watch": [],
+    "snap": [],
+    "save": []
+  },
+  "start": 0,
+  "end": 10400,
+  "state": null,
+  "hashes": {
+    "r22-dot\\satomi-cn-r22-dot.cue": "059874feb91a72dafa2bf702f88af263106db04517c4171a53592602d4b97279",
+    "r22-dot\\satomi-cn-r22-dot.bin": "6ad9d5ea0a9eddbda51d29015c20c8ee3ef741cc7a38cfb8abba537bba431ed6",
+    "work\\pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+    "work\\scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+  },
+  "av": {
+    "w": 256,
+    "h": 240,
+    "maxw": 640,
+    "maxh": 512,
+    "aspect": 1.3333333730697632,
+    "fps": 60.0,
+    "rate": 44100.0
+  },
+  "saves": []
+}

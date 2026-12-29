@@ -1,0 +1,48 @@
+{
+  "pid": 116404,
+  "options": {
+    "audio": false,
+    "photo": [
+      2420,
+      2600,
+      4100,
+      4400,
+      4600,
+      4800,
+      4900,
+      5200,
+      5500,
+      5600,
+      5750
+    ],
+    "disc": "r22-dot",
+    "tag": "r22-dot-swan-status",
+    "end": 6000,
+    "state": null,
+    "card": "r19-card/read.mcd",
+    "seq": "r22beetlestatus",
+    "every": 180,
+    "watch": [],
+    "snap": [],
+    "save": []
+  },
+  "start": 0,
+  "end": 6000,
+  "state": null,
+  "hashes": {
+    "r22-dot\\satomi-cn-r22-dot.cue": "059874feb91a72dafa2bf702f88af263106db04517c4171a53592602d4b97279",
+    "r22-dot\\satomi-cn-r22-dot.bin": "6ad9d5ea0a9eddbda51d29015c20c8ee3ef741cc7a38cfb8abba537bba431ed6",
+    "work\\pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+    "work\\scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+  },
+  "av": {
+    "w": 256,
+    "h": 224,
+    "maxw": 1024,
+    "maxh": 512,
+    "aspect": 1.3061225414276123,
+    "fps": 59.81733322143555,
+    "rate": 44100.0
+  },
+  "saves": []
+}
