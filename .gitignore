@@ -1,0 +1,17 @@
+*.bin
+*.iso
+*.chd
+*.img
+*.rom
+*.mcr
+*.srm
+*.state
+*.mp4
+*.mkv
+*.wav
+*.pcm
+*.flac
+*.mp3
+*.zip
+__pycache__/
+applied/
