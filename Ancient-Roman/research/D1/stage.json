@@ -1,0 +1,79 @@
+{
+  "disc": 1,
+  "stub": "0x80096634",
+  "strings": 5411,
+  "modes": {
+    "relative": 5021,
+    "direct": 212,
+    "pad": 178
+  },
+  "menu": 500,
+  "review": 1712,
+  "fonts": {
+    "fusion-pixel-12px-monospaced-zh_hans.ttf": "0582247a2d5e5240ac8ccb2e18de2253eab59a0764ac807420eb2fdfb6910b42",
+    "MuzaiPixelFix.ttf": "fdf200f8c5dee6eb1a14e8161e90664b54487d30086084ebcf516c707addd09f",
+    "SIMSUN.TTC": "346c3d9c8c827faa22c0d7951a9d6e2dcbb1ceb9501ee4533ddf8026ddc21735"
+  },
+  "files": {
+    "SLPS_011.08": "7a3b67dbc79de9a2957decb2fa00fd9fa3cb050ed39e13d6591ef95f5f3366c0",
+    "DATA0000/BASE.FBS": "965387144722823619ff909e5d7ae1420b30195f407688ecba544fc50f513da5",
+    "C05/TITLE.TIM": "350f42e9156fb0faa5f28dbc2efe5948cf595567825171517a4abfa3af8ef5e1",
+    "C05/OVER.TIM": "989504be8b9bfb659f6ce8435c49a13f2ff1f4a73ea7134ac98ef931686eeca6",
+    "C05/FIN.TIM": "a1ad7a672ef13c3e11d49373c0e00efa5683e21d6b183356e0921df528b9c862",
+    "C05/ROGO.TIM": "555de7558bc809fee03f3be057ef20915c358d266419a69043fc61eead9de6e5",
+    "S00/S000.DAT": "49fe7d563185ab058246a22360cc5382d460a050a2f67a6c747177910c738e17",
+    "S00/S001.DAT": "eae3280de6ff0c7fd39949982be1840e89260758b360f3655aa9ca907390f63c",
+    "S00/S002.DAT": "7c901aa79acd08d044f154fafcb6762a6abda2b69c70a3cd1a16414be3beeb55",
+    "S00/S003.DAT": "df100ccc67b3d694ba6ed30c19472988613b80cebca3c6e2d4e4c0642a033a1a",
+    "S00/S004.DAT": "2dfe79ef1b7ad855fcae9bbae1c1c039a88fb1c000a8ed6f55055542b13a4d91",
+    "S00/S005.DAT": "5a5e3971521b061af8396eced5f8319f0fea1f9794a81af5fec1db9b8b6c6bde",
+    "S00/S006.DAT": "c4941ba0355c421378b240ea4813f7332734ed0c0e4be54ddf90ec42fe28cb74",
+    "S00/S007.DAT": "f2618f4f7d7389626bbdfc6c5b373d296dc374457d1aa5d8a1bd4adb4f9cb707",
+    "S00/S008.DAT": "137c5a46a17902a95074e451a1ea72350353549039b7a2dd522a8287846049f5",
+    "S00/S009.DAT": "370837d8dd6617dd2fc59ee03ab6a5c78c70a16944074aef1ef2c19aa1da3dfa",
+    "S00/S010.DAT": "39dd0171960f0687b91e04e1f2114a4f7f445450c76a7d493ca0e7477b287ced",
+    "S00/S011.DAT": "428324ecaacd71b61521fabff0e141ba847afab03cc8e3f4d6579b98e155b77c",
+    "S00/S012.DAT": "7f61c48ca16f0a89bae2658f733a64b640a13115d48c7a90c1b2fcda34720998",
+    "S00/S013.DAT": "70acae1d6c8b69134628f4bf0a98dc59416bbe9e99eeade28147fa8868391ba2",
+    "S00/S014.DAT": "eda988c93abcd01f36781b6add4d1bd150bcec2b414c5e8e8980fb768bc2912a",
+    "S00/S015.DAT": "e1256dd50a18490ab0f13e60f650ebc3f2a249a6497054c3e3a774255a1d4515",
+    "S00/S016.DAT": "94d021722608cd45f6b2969f5228de30a6fe6457319cb36536cb9708900d4d0f",
+    "S00/S017.DAT": "03da253705a4166451e0e95a278e51eda300bde7b5a686c0fa9fef5cd38b8e30",
+    "S00/S018.DAT": "a8cab38abb7228aec83cc5d399558e1f0bbc5ca97f2d946419187799e7b25133",
+    "S00/S019.DAT": "5814d5a2a48ccf59deaae74242bd8be1566aa178e22473b2b01366584d705bfa",
+    "S00/S020.DAT": "20ddcc55ec994747cf3a8301043e4485f58cd65902bbcc2b85df0c7f06557754",
+    "S00/S021.DAT": "7b13647e4d11f25238ba714c45d8a8238774de02c6e709dd88fdfe8cb6efea55",
+    "S00/S022.DAT": "6c5c17d3627b91e9602b612284c3bc6ff37a15889d11f746bfc20fd0a2d3ed8b",
+    "S00/S023.DAT": "a793d24762ad275dcb5a53567c98192be89b2f30f7a4b2360595ea06aeb58dd8",
+    "S00/S024.DAT": "3b144c6d40c9bd1fc4734664b535d5a5efaeb5e692441aecd22c74fb3fef568a",
+    "S00/S025.DAT": "3d8b1f034bceddee03fe6bef00fbda57653d3d2adf9f5c868d5386fd33dbcd0b"
+  },
+  "tables": {
+    "dialogue.csv": "c5ab693a34e39874a254750e86c2346abf3ec0c0d3ee16669734a6a27239bed1",
+    "glyphs.json": "237bf90183b8c157664d87f44295f35fc4db04eaaca81803cee7f77e182d8083",
+    "menu.json": "50f547561a82b45c8b62b80c808b56e919e0b7d6d13a326cc5a3b098fbb60d1f",
+    "review.csv": "4f9b0f5fe5acdc53676dbf356167c6fa8624f2ddcd09b96d4529c00f90eab2dc",
+    "strings.json": "ca1139d0972d6816c3f855d93f771c6f4a67634d9fa7322e15681c44ff0e6f03"
+  },
+  "menu_font": "muzai",
+  "fresh_menu_carriers": true,
+  "status_base": "v12_title_only",
+  "status_labels": {
+    "LV": "等级",
+    "MG": "魔攻",
+    "AP": "攻击",
+    "IQ": "魔抗",
+    "DP": "防御",
+    "ST": "暴伤",
+    "QP": "速度",
+    "SK": "暴率"
+  },
+  "status_carrier": {
+    "token": "d69d",
+    "bit": 3,
+    "x": 1256,
+    "y": 240,
+    "source": "MuzaiPixelFix.ttf",
+    "pixels": "67a04fd39d210487100f652027d00f7f75c08a017d3af7afa7a2677a8e08f2b7"
+  }
+}

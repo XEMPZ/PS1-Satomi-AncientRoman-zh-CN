@@ -1,0 +1,17 @@
+*.bin
+*.iso
+*.chd
+*.img
+*.rom
+*.sav
+*.srm
+*.mcr
+*.state
+*.partial
+*.wav
+*.mp3
+*.str
+*.xa
+*.zip
+__pycache__/
+.env*

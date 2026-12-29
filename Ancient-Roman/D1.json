@@ -1,0 +1,12 @@
+{
+  "version": "v13_status_labels_candidate6",
+  "disc": 1,
+  "source": "0aa14007783baae369811fc306651359c0055c4c44382285f3e7ecc0b61ab5e5",
+  "output": "a5155050d5631a27c7e4322f0ee5f032ccb0c01905ef1e03a24bbda14a304bd5",
+  "size": 498703968,
+  "roundtrip": "a5155050d5631a27c7e4322f0ee5f032ccb0c01905ef1e03a24bbda14a304bd5",
+  "patch": "1046ffbc24cbab885fc8ff0d605ddbd59e3d5674eb4217e1106f5ecb6f8e5f9e",
+  "cue": "f9c1e809b52e801cd484faa0e8aa811c5460251fb972e789d4a87a8a18f1b3db",
+  "sectors": 630,
+  "stage": "13695e9ee6d66e30f31f4e3e5756984732178875e4eb8559e48d856007607325"
+}

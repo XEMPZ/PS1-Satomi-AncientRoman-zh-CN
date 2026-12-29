@@ -1,0 +1,77 @@
+{
+  "disc": 2,
+  "stub": "0x800964ec",
+  "strings": 5212,
+  "modes": {
+    "relative": 5001,
+    "direct": 211
+  },
+  "menu": 500,
+  "review": 1655,
+  "fonts": {
+    "fusion-pixel-12px-monospaced-zh_hans.ttf": "0582247a2d5e5240ac8ccb2e18de2253eab59a0764ac807420eb2fdfb6910b42",
+    "MuzaiPixelFix.ttf": "fdf200f8c5dee6eb1a14e8161e90664b54487d30086084ebcf516c707addd09f",
+    "SIMSUN.TTC": "346c3d9c8c827faa22c0d7951a9d6e2dcbb1ceb9501ee4533ddf8026ddc21735"
+  },
+  "files": {
+    "SLPS_011.09": "81bb3a3ddd1e4ff93ebf2c18b145f0c14cb7c004f6425584e586c2e1a621a35e",
+    "DATA0000/BASE.FBS": "47550b566e7f2862ff354f46b03c631a67f473a6e880b1db0b84c14d727feb67",
+    "C05/TITLE.TIM": "350f42e9156fb0faa5f28dbc2efe5948cf595567825171517a4abfa3af8ef5e1",
+    "C05/OVER.TIM": "989504be8b9bfb659f6ce8435c49a13f2ff1f4a73ea7134ac98ef931686eeca6",
+    "C05/FIN.TIM": "a1ad7a672ef13c3e11d49373c0e00efa5683e21d6b183356e0921df528b9c862",
+    "S00/S000.DAT": "22b714c5affc7c5e009b0a21f85b37d0d1e601da0ebe18d7afc1800d86b577e8",
+    "S00/S001.DAT": "ede7c936281ff047e14bc2b23a3ad6d5b6576682080bc7e2eb598efb1ecf46e9",
+    "S00/S002.DAT": "d61e5f3aeed4709aa113182d1064c59886e3c16f084625195a46f546f5f3200d",
+    "S00/S003.DAT": "5345d104b303358050a70989b8953176988fb07320500ef8c8a7ea97d40a83ad",
+    "S00/S004.DAT": "662b366189751a6a62773b8bfdbfc54343a31e48bbd81064a9295236ef0d101c",
+    "S00/S005.DAT": "d9b9a06c9e26dbc5d1693695ce8372f6197141eaab938d59553fe9e03690e031",
+    "S00/S006.DAT": "0f6bee1970065cf761c988545694a781651d49d6c88d47e594603b428f8ca719",
+    "S00/S007.DAT": "7ec26b7f087432c974c7056280abb21565db64858442bd485e5c17a16b58d6b0",
+    "S00/S008.DAT": "d6a407a018ba8953a607bf32eae6b7fd8789ad95dbc217e56bcb8dd716429fb9",
+    "S00/S009.DAT": "731df0198e4b01caecb8bb391a977f05b3336e8d7400a5c4549b21611ea3e9b0",
+    "S00/S010.DAT": "0297c725f7aa6f8befa7c39f354787b84b5db6a17b348df116bf527db4619593",
+    "S00/S011.DAT": "5cc8b65ae66b7a8274c75f8ca8f128f257bc4e49dda99d2f54823f62e64ba60e",
+    "S00/S012.DAT": "2848e423e3c02eb40ccaea8f7591cc09e3e02494107a87c7273ee20eebb980a0",
+    "S00/S013.DAT": "bf79bf08d2b9afab35b3f4f554df6faaf6cff00e5cd072101928c4ce03bf0033",
+    "S00/S014.DAT": "91c1fa6fcf6fb945721667eef6c90aedde9e7602ea25f1275de645ed829ed5f2",
+    "S00/S015.DAT": "226d53f96955e6997858fa54d1469342eec60f4b9bc1fd1bc724d2799de44e47",
+    "S00/S016.DAT": "ae232360aba6d2e9acb912566d048b018363265a4f60c8c7f4db6beabb69868d",
+    "S00/S017.DAT": "418b38c6ba4dc9b6e151fb3d7e09ce26c4424a8864e1f1d49bc7bc2b80f393a8",
+    "S00/S018.DAT": "44e63748eaa751e351a75bf3a936b18c53215928126c8ca65180ded319f59ec4",
+    "S00/S019.DAT": "773751b14c152f0ab42b1915151baf23c0834c6c61c927d5c2748ad2921f8ba0",
+    "S00/S020.DAT": "9735855ebdb964c215c1c350ebc630336f718df66acf846d0d91b151bd7b8865",
+    "S00/S021.DAT": "0c702aa227d7fe6a3449d19794b1ab856b5f1b6c748f71d6e97f430988e72cca",
+    "S00/S022.DAT": "49232cb4caff0b71fc3e99382dbf662975ff1335396f11c66343c7f57b8ac2f9",
+    "S00/S023.DAT": "ae4a91562603e415dcabcec4ddabf7501196b712b7166d01742eab76d9c6cde2",
+    "S00/S024.DAT": "4f168e955f482f35484d805a1a7c13af98d665f457326798a6e20bc5e5800185",
+    "S00/S025.DAT": "c8c889b9e1a25183cea721749d217c2801624524f95ac3ca40f100a008d41878"
+  },
+  "tables": {
+    "dialogue.csv": "bf989d3f2d0771f402d9fde62fe2ac61a7bfd60f6d85f2aa6b3ace3e009c9096",
+    "glyphs.json": "4d4708871a40e0cbeeb1014a360d3e233892bb62246b7111c9147075656e66b6",
+    "menu.json": "c9e29b5352bee6fd71a9bcc048800c4bfc3c7d0ffe2db99af3b8c9d760a859d0",
+    "review.csv": "663a292647c9f76f84119e8853fe725d0f5e1f577884e90374e3967949e800f7",
+    "strings.json": "0f2fe171d93112bd2dd624a7f344054e5c6a2e02914f28887ab6b7801663e95d"
+  },
+  "menu_font": "muzai",
+  "fresh_menu_carriers": true,
+  "status_base": "v12_title_only",
+  "status_labels": {
+    "LV": "等级",
+    "MG": "魔攻",
+    "AP": "攻击",
+    "IQ": "魔抗",
+    "DP": "防御",
+    "ST": "暴伤",
+    "QP": "速度",
+    "SK": "暴率"
+  },
+  "status_carrier": {
+    "token": "d69d",
+    "bit": 3,
+    "x": 1256,
+    "y": 240,
+    "source": "MuzaiPixelFix.ttf",
+    "pixels": "67a04fd39d210487100f652027d00f7f75c08a017d3af7afa7a2677a8e08f2b7"
+  }
+}
