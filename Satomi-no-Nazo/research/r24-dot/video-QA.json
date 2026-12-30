@@ -1,0 +1,167 @@
+{
+  "file": "Satomi-no-Nazo_zh-CN_r24-dot_发布演示.mp4",
+  "sha256": "43c6dcea63e6796ff50b6c52bffa08e6a211b0be6ba9a747048e221ff3ed5bd5",
+  "frames": 18000,
+  "seconds": 300,
+  "dimensions": [
+    1440,
+    1080
+  ],
+  "fps": 60,
+  "DAR": "4:3",
+  "codec": "h264",
+  "stereo_rate": 44100,
+  "source_samples": 13230000,
+  "strict_full_decode": "pass",
+  "min_AAC_correlation": 0.9961888351715242,
+  "opening": {
+    "source_frames": [
+      2900,
+      8500
+    ],
+    "output_frames": [
+      2137,
+      7737
+    ],
+    "pre_AAC_identical": true,
+    "stereo_pcm_sha256": "bf91363abc62f719ff1d15ccabcbfa6c630df4372847deaf4663f67acc432d67"
+  },
+  "caption_matches": [
+    3196,
+    5462,
+    8193
+  ],
+  "low_motion": [
+    {
+      "out": [
+        0,
+        180
+      ],
+      "take": "sound",
+      "distinct_offsets": 177,
+      "buttons": []
+    },
+    {
+      "out": [
+        13812,
+        14090
+      ],
+      "take": "counter",
+      "distinct_offsets": 28,
+      "buttons": [
+        "A",
+        "down"
+      ]
+    },
+    {
+      "out": [
+        16612,
+        16831
+      ],
+      "take": "north",
+      "distinct_offsets": 48,
+      "buttons": [
+        "right",
+        "up"
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "content": "标题",
+      "out": 47,
+      "take": "sound",
+      "frame": 1200
+    },
+    {
+      "content": "起名",
+      "out": 1397,
+      "take": "story",
+      "frame": 2160
+    },
+    {
+      "content": "开场",
+      "out": 2433,
+      "take": "story",
+      "frame": 3196
+    },
+    {
+      "content": "字幕",
+      "out": 7430,
+      "take": "story",
+      "frame": 8193
+    },
+    {
+      "content": "对话",
+      "out": 10101,
+      "take": "story",
+      "frame": 13000
+    },
+    {
+      "content": "宝箱",
+      "out": 11826,
+      "take": "pickup",
+      "frame": 780
+    },
+    {
+      "content": "给谁",
+      "out": 12186,
+      "take": "pickup",
+      "frame": 1140
+    },
+    {
+      "content": "道具说明",
+      "out": 12326,
+      "take": "pickup",
+      "frame": 1280
+    },
+    {
+      "content": "店铺",
+      "out": 13965,
+      "take": "counter",
+      "frame": 800
+    },
+    {
+      "content": "角色选择",
+      "out": 14414,
+      "take": "story",
+      "frame": 25020
+    },
+    {
+      "content": "装备",
+      "out": 14474,
+      "take": "story",
+      "frame": 25080
+    },
+    {
+      "content": "候选",
+      "out": 14594,
+      "take": "story",
+      "frame": 25200
+    },
+    {
+      "content": "无法用",
+      "out": 15475,
+      "take": "combat",
+      "frame": 1330
+    },
+    {
+      "content": "状态",
+      "out": 16305,
+      "take": "north",
+      "frame": 2040
+    },
+    {
+      "content": "同伴",
+      "out": 16425,
+      "take": "north",
+      "frame": 2160
+    },
+    {
+      "content": "职业变更",
+      "out": 17475,
+      "take": "north",
+      "frame": 3210
+    }
+  ]
+}

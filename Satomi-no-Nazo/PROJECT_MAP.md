@@ -1,3 +1,7 @@
+# r24-dot 当前入口
+
+最新发布见 [原盘直接补丁](releases/r24-dot/README.md) 和 [r24 开发交接](research/r24-dot/README.md)。下方旧工程说明为 r10 历史资料，不是当前限制清单。
+
 # 工程结构和接手说明
 
 - patch/：最终 r10 差分及 CUE。apply_patch.py 是面向玩家、可独立验证的还原入口。

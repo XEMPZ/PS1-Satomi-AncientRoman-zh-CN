@@ -1,0 +1,260 @@
+{
+  "audio_samples": 13230000,
+  "original_samples": 13230000,
+  "clip_checks": [
+    {
+      "take": "sound",
+      "frames": 767,
+      "decoded_rms": 2045.7603388062778,
+      "original_rms": 2048.733287459237,
+      "correlation": 0.9994147124169115,
+      "difference_rms": 70.09411938441751,
+      "distinct_source_buffers": 474,
+      "input_frames": 35
+    },
+    {
+      "take": "story",
+      "frames": 8389,
+      "decoded_rms": 2949.878112436966,
+      "original_rms": 2954.570842803018,
+      "correlation": 0.9991859697300672,
+      "difference_rms": 119.21232319081265,
+      "distinct_source_buffers": 3983,
+      "input_frames": 320
+    },
+    {
+      "take": "story",
+      "frames": 1970,
+      "decoded_rms": 2139.5861747602294,
+      "original_rms": 2140.138380934114,
+      "correlation": 0.9997304305850259,
+      "difference_rms": 49.68914140788396,
+      "distinct_source_buffers": 491,
+      "input_frames": 1932
+    },
+    {
+      "take": "pickup",
+      "frames": 1415,
+      "decoded_rms": 2727.6719657108924,
+      "original_rms": 2729.034080567638,
+      "correlation": 0.9996666930800581,
+      "difference_rms": 70.45671359233948,
+      "distinct_source_buffers": 309,
+      "input_frames": 718
+    },
+    {
+      "take": "town",
+      "frames": 714,
+      "decoded_rms": 2525.182472147576,
+      "original_rms": 2529.0734887202066,
+      "correlation": 0.9990470114457348,
+      "difference_rms": 110.3866370710583,
+      "distinct_source_buffers": 167,
+      "input_frames": 266
+    },
+    {
+      "take": "counter",
+      "frames": 931,
+      "decoded_rms": 2574.554057234546,
+      "original_rms": 2579.0694707951966,
+      "correlation": 0.9988705829279491,
+      "difference_rms": 122.53660657635577,
+      "distinct_source_buffers": 187,
+      "input_frames": 253
+    },
+    {
+      "take": "story",
+      "frames": 529,
+      "decoded_rms": 3238.4062531255563,
+      "original_rms": 3243.5161208425425,
+      "correlation": 0.9990308972564792,
+      "difference_rms": 142.7636292243162,
+      "distinct_source_buffers": 76,
+      "input_frames": 107
+    },
+    {
+      "take": "north",
+      "frames": 712,
+      "decoded_rms": 2186.844855599145,
+      "original_rms": 2190.712534553957,
+      "correlation": 0.9987239024927143,
+      "difference_rms": 110.63841678939066,
+      "distinct_source_buffers": 329,
+      "input_frames": 695
+    },
+    {
+      "take": "combat",
+      "frames": 158,
+      "decoded_rms": 2296.3653879810895,
+      "original_rms": 2308.0493701702685,
+      "correlation": 0.9961888351715242,
+      "difference_rms": 201.31885383472098,
+      "distinct_source_buffers": 79,
+      "input_frames": 24
+    },
+    {
+      "take": "north",
+      "frames": 2415,
+      "decoded_rms": 3143.849039816649,
+      "original_rms": 3155.7199480974723,
+      "correlation": 0.997216537502431,
+      "difference_rms": 235.30094901249998,
+      "distinct_source_buffers": 671,
+      "input_frames": 1102
+    }
+  ],
+  "capture_metadata": {
+    "combat": {
+      "start": 0,
+      "end": 1540,
+      "state": "takes/story/26652.state",
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    },
+    "counter": {
+      "start": 0,
+      "end": 1055,
+      "state": "takes/story/20022.state",
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    },
+    "north": {
+      "start": 0,
+      "end": 3734,
+      "state": "takes/story/26652.state",
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    },
+    "pickup": {
+      "start": 0,
+      "end": 1495,
+      "state": "takes/story/17811.state",
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    },
+    "sound": {
+      "start": 0,
+      "end": 2300,
+      "state": null,
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    },
+    "story": {
+      "start": 0,
+      "end": 26652,
+      "state": null,
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": [
+        17811,
+        18382,
+        20022,
+        26652
+      ]
+    },
+    "town": {
+      "start": 0,
+      "end": 1352,
+      "state": "takes/story/18382.state",
+      "hashes": {
+        "pcsx_rearmed_libretro.dll": "111c15c26e01b9ae989f23d176c8bbb604969ece8a53bc4de85dd0503faed1be",
+        "satomi-cn-r24-dot.bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+        "satomi-cn-r24-dot.cue": "9e4094f64f03f8a871273fdd05cbe748d4a27b00abc023ee40b478c9f75b5083",
+        "scph5500.bin": "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+      },
+      "av": {
+        "w": 256,
+        "h": 240,
+        "maxw": 640,
+        "maxh": 512,
+        "aspect": 1.3333333730697632,
+        "fps": 60.0,
+        "rate": 44100.0
+      },
+      "saves": []
+    }
+  }
+}

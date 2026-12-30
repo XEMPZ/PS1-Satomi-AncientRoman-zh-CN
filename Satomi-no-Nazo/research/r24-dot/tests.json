@@ -1,0 +1,652 @@
+{
+  "bin": "0c88c1ff567a59873fb86f8cd41e56f54b0fff323540337aa05409f5c20c05e3",
+  "runs": {
+    "beetle-equip": {
+      "folder": "QA/play/beetle-equip",
+      "end": 6000,
+      "seq": "r21beetleequip",
+      "state": null,
+      "qa_only": false,
+      "png_count": 53
+    },
+    "beetle-status": {
+      "folder": "QA/play/beetle-status",
+      "end": 6000,
+      "seq": "r22beetlestatus",
+      "state": null,
+      "qa_only": false,
+      "png_count": 53
+    },
+    "combat": {
+      "folder": "QA/play/combat",
+      "end": 1540,
+      "seq": "combat",
+      "state": "takes/r24-full/26652.state",
+      "qa_only": false,
+      "png_count": 155
+    },
+    "counter": {
+      "folder": "QA/play/counter",
+      "end": 875,
+      "seq": "counter",
+      "state": "takes/r24-full/20022.state",
+      "qa_only": false,
+      "png_count": 38
+    },
+    "empty": {
+      "folder": "QA/RAM-only/empty",
+      "end": 850,
+      "seq": "empty24",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": true,
+      "png_count": 44
+    },
+    "fight": {
+      "folder": "QA/RAM-only/fight",
+      "end": 1540,
+      "seq": "combat",
+      "state": "takes/r24-full/26652.state",
+      "qa_only": true,
+      "png_count": 56
+    },
+    "four": {
+      "folder": "QA/RAM-only/four",
+      "end": 575,
+      "seq": "equip23",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": true,
+      "png_count": 23
+    },
+    "full": {
+      "folder": "QA/play/full",
+      "end": 30388,
+      "seq": "full",
+      "state": null,
+      "qa_only": false,
+      "png_count": 286
+    },
+    "inspect": {
+      "folder": "QA/play/inspect",
+      "end": 1520,
+      "seq": "inspect23",
+      "state": "takes/r24-full/17811.state",
+      "qa_only": false,
+      "png_count": 55
+    },
+    "long": {
+      "folder": "QA/RAM-only/long",
+      "end": 575,
+      "seq": "equip23",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": true,
+      "png_count": 23
+    },
+    "name": {
+      "folder": "QA/play/name",
+      "end": 700,
+      "seq": "name_test",
+      "state": "takes/r24-full/1700.state",
+      "qa_only": false,
+      "png_count": 36
+    },
+    "pack": {
+      "folder": "QA/RAM-only/pack",
+      "end": 850,
+      "seq": "pack24",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": true,
+      "png_count": 44
+    },
+    "pickup": {
+      "folder": "QA/play/pickup",
+      "end": 1495,
+      "seq": "pickup",
+      "state": "takes/r24-full/17811.state",
+      "qa_only": false,
+      "png_count": 76
+    },
+    "prices": {
+      "folder": "QA/RAM-only/prices",
+      "end": 875,
+      "seq": "counter",
+      "state": "takes/r24-full/20022.state",
+      "qa_only": true,
+      "png_count": 35
+    },
+    "rebuilt": {
+      "folder": "QA/play/rebuilt",
+      "end": 10300,
+      "seq": "full",
+      "state": null,
+      "qa_only": false,
+      "png_count": 25
+    },
+    "remove": {
+      "folder": "QA/play/remove",
+      "end": 660,
+      "seq": "unequip23",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": false,
+      "png_count": 25
+    },
+    "sale": {
+      "folder": "QA/RAM-only/sale",
+      "end": 850,
+      "seq": "sale24",
+      "state": "takes/r24-full/20022.state",
+      "qa_only": true,
+      "png_count": 44
+    },
+    "saya": {
+      "folder": "QA/play/saya",
+      "end": 10400,
+      "seq": "saya",
+      "state": null,
+      "qa_only": false,
+      "png_count": 49
+    },
+    "sell": {
+      "folder": "QA/RAM-only/sell",
+      "end": 850,
+      "seq": "sell24",
+      "state": "takes/r24-full/20022.state",
+      "qa_only": true,
+      "png_count": 44
+    },
+    "sound": {
+      "folder": "QA/play/sound",
+      "end": 2300,
+      "seq": "r19sound",
+      "state": null,
+      "qa_only": false,
+      "png_count": 49
+    },
+    "spell": {
+      "folder": "QA/RAM-only/spell",
+      "end": 850,
+      "seq": "spell24",
+      "state": "takes/r24-full/24800.state",
+      "qa_only": true,
+      "png_count": 44
+    },
+    "swan-equip": {
+      "folder": "QA/play/swan-equip",
+      "end": 6000,
+      "seq": "r21beetleequip",
+      "state": null,
+      "qa_only": false,
+      "png_count": 53
+    },
+    "swan-status": {
+      "folder": "QA/play/swan-status",
+      "end": 6000,
+      "seq": "r22beetlestatus",
+      "state": null,
+      "qa_only": false,
+      "png_count": 53
+    }
+  },
+  "card": {
+    "blank": {
+      "pid": 47436,
+      "status": 0,
+      "before": null,
+      "after": "78b6d4ac9ab4d23caf7e5f04f83539bf5d994cccfb0a709d14ac53d05c8e21ef",
+      "cmd": [
+        "-B",
+        "play_satomi.py",
+        "1",
+        "blank",
+        "0",
+        "--every",
+        "500",
+        "--keys",
+        "",
+        "--bin",
+        "satomi-cn-r24-dot.cue",
+        "--snap",
+        ""
+      ]
+    },
+    "write": {
+      "pid": 119076,
+      "status": 0,
+      "before": "78b6d4ac9ab4d23caf7e5f04f83539bf5d994cccfb0a709d14ac53d05c8e21ef",
+      "after": "3578d2a0874e96f2c3ac47f2b615b028b5ce482395114857aeb838cb92941d78",
+      "cmd": [
+        "-B",
+        "play_satomi.py",
+        "1",
+        "write",
+        "14700",
+        "--every",
+        "500",
+        "--keys",
+        "start/300/1600/80/5,A/1600/2200/70/5,down/2250/2395/20/4,right/2450/2595/20/4,A/2660/2670/80/5,down/2800/2945/20/4,right/3000/3145/20/4,A/3220/3230/80/5,down/3350/3495/20/4,right/3550/3695/20/4,A/3780/3790/80/5,A/3900/11200/70/5,right/11220/11600/500/380,up/11610/11900/400/290,A/11820/13500/70/5,up/12600/13600/1100/990,X/13700/13705/10/4,up/13800/13806/20/4,A/13900/13906/20/5,A/14100/14110/20/5,A/14400/14410/20/5",
+        "--bin",
+        "satomi-cn-r24-dot.cue",
+        "--snap",
+        "3800,9760,10200,10240,13699,13850,14000,14100,14300,14400,14500,14700"
+      ]
+    },
+    "read": {
+      "pid": 139176,
+      "status": 0,
+      "before": "3578d2a0874e96f2c3ac47f2b615b028b5ce482395114857aeb838cb92941d78",
+      "after": "3578d2a0874e96f2c3ac47f2b615b028b5ce482395114857aeb838cb92941d78",
+      "cmd": [
+        "-B",
+        "play_satomi.py",
+        "1",
+        "read",
+        "7300",
+        "--every",
+        "500",
+        "--keys",
+        "start/300/1600/80/5,down/1500/1510/20/4,A/1600/1610/20/5,A/2100/2110/20/5,A/2400/2410/20/5,X/7050/7060/20/5,A/7160/7170/20/5",
+        "--bin",
+        "satomi-cn-r24-dot.cue",
+        "--snap",
+        "1500,1600,2000,2100,2300,2400,2600,3000,7000,7150,7300"
+      ]
+    }
+  },
+  "r22_pixel_diffs": {
+    "full": {
+      "1530": {
+        "pixels": 0,
+        "box": null
+      },
+      "17811": {
+        "pixels": 0,
+        "box": null
+      },
+      "18382": {
+        "pixels": 0,
+        "box": null
+      },
+      "20022": {
+        "pixels": 0,
+        "box": null
+      },
+      "20550": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "20620": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "20650": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "21000": {
+        "pixels": 911,
+        "box": [
+          16,
+          46,
+          127,
+          89
+        ]
+      },
+      "2160": {
+        "pixels": 1498,
+        "box": [
+          16,
+          94,
+          239,
+          193
+        ]
+      },
+      "24000": {
+        "pixels": 652,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "25080": {
+        "pixels": 4328,
+        "box": [
+          24,
+          20,
+          239,
+          227
+        ]
+      },
+      "25200": {
+        "pixels": 3657,
+        "box": [
+          24,
+          20,
+          239,
+          227
+        ]
+      },
+      "26652": {
+        "pixels": 0,
+        "box": null
+      },
+      "27941": {
+        "pixels": 954,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "28000": {
+        "pixels": 1035,
+        "box": [
+          24,
+          20,
+          158,
+          216
+        ]
+      },
+      "28050": {
+        "pixels": 954,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "28100": {
+        "pixels": 954,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "28200": {
+        "pixels": 954,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "28693": {
+        "pixels": 230,
+        "box": [
+          63,
+          96,
+          74,
+          138
+        ]
+      },
+      "28813": {
+        "pixels": 229,
+        "box": [
+          63,
+          96,
+          74,
+          138
+        ]
+      },
+      "29503": {
+        "pixels": 954,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "29863": {
+        "pixels": 886,
+        "box": [
+          24,
+          20,
+          115,
+          66
+        ]
+      },
+      "30388": {
+        "pixels": 173,
+        "box": [
+          130,
+          106,
+          139,
+          151
+        ]
+      },
+      "3196": {
+        "pixels": 0,
+        "box": null
+      },
+      "5462": {
+        "pixels": 0,
+        "box": null
+      },
+      "8193": {
+        "pixels": 0,
+        "box": null
+      },
+      "8552": {
+        "pixels": 0,
+        "box": null
+      }
+    },
+    "saya": {
+      "10400": {
+        "pixels": 0,
+        "box": null
+      },
+      "3714": {
+        "pixels": 0,
+        "box": null
+      },
+      "5790": {
+        "pixels": 0,
+        "box": null
+      },
+      "8154": {
+        "pixels": 0,
+        "box": null
+      },
+      "9450": {
+        "pixels": 0,
+        "box": null
+      }
+    },
+    "sound": {
+      "1530": {
+        "pixels": 0,
+        "box": null
+      },
+      "1590": {
+        "pixels": 0,
+        "box": null
+      },
+      "1650": {
+        "pixels": 0,
+        "box": null
+      },
+      "1710": {
+        "pixels": 0,
+        "box": null
+      },
+      "1770": {
+        "pixels": 0,
+        "box": null
+      },
+      "1830": {
+        "pixels": 0,
+        "box": null
+      },
+      "1920": {
+        "pixels": 0,
+        "box": null
+      },
+      "2070": {
+        "pixels": 0,
+        "box": null
+      },
+      "2130": {
+        "pixels": 0,
+        "box": null
+      },
+      "2250": {
+        "pixels": 0,
+        "box": null
+      }
+    },
+    "pickup": {
+      "1140": {
+        "pixels": 2632,
+        "box": [
+          24,
+          20,
+          239,
+          227
+        ]
+      },
+      "1495": {
+        "pixels": 0,
+        "box": null
+      },
+      "780": {
+        "pixels": 0,
+        "box": null
+      }
+    },
+    "combat": {
+      "1280": {
+        "pixels": 0,
+        "box": null
+      },
+      "1330": {
+        "pixels": 1345,
+        "box": [
+          24,
+          20,
+          219,
+          217
+        ]
+      },
+      "1360": {
+        "pixels": 1369,
+        "box": [
+          24,
+          20,
+          219,
+          217
+        ]
+      },
+      "1390": {
+        "pixels": 1076,
+        "box": [
+          24,
+          20,
+          158,
+          217
+        ]
+      },
+      "1420": {
+        "pixels": 1070,
+        "box": [
+          24,
+          20,
+          158,
+          217
+        ]
+      },
+      "1450": {
+        "pixels": 1345,
+        "box": [
+          24,
+          20,
+          219,
+          217
+        ]
+      },
+      "1540": {
+        "pixels": 1345,
+        "box": [
+          24,
+          20,
+          219,
+          217
+        ]
+      }
+    },
+    "counter": {
+      "600": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "680": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "735": {
+        "pixels": 671,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      },
+      "875": {
+        "pixels": 640,
+        "box": [
+          52,
+          46,
+          127,
+          131
+        ]
+      }
+    }
+  },
+  "battle_name_mismatched_ink_pixels": {
+    "1330": 0,
+    "1360": 0,
+    "1390": 0,
+    "1420": 0,
+    "1450": 0
+  },
+  "rebuilt_matches": [
+    1530,
+    2160,
+    3196,
+    5462,
+    8193,
+    8552
+  ]
+}
