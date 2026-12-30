@@ -14,3 +14,5 @@
 开发资料：[里见之谜 r24](Satomi-no-Nazo/research/r24-dot/README.md) · [历史r22](Satomi-no-Nazo/research/r22-dot/README.md) · [历史r18–r21](Satomi-no-Nazo/research/r18-r21/README.md) · [远古浪漫 v16–v17](Ancient-Roman/research/v16-v17/README.md)。历史r10/v13保留在旧 Release 和原项目目录。
 
 自有原创代码与资料采用 [MITNC-1.0](LICENSE)，详情 [许可范围](LICENSE-SCOPE.md)。保留第三方字体/工具及原作权利。仓库不提供游戏镜像、BIOS、原始音视频与字体本体。
+
+结项研究归档：[CUE 早期逆向笔记、历史失败案例与布局审计](research-archive/README.md)。
